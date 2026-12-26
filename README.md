@@ -15,10 +15,10 @@
 
 | 系统 | 安装包 | 首次安装 |
 | --- | --- | --- |
-| Windows 10 22H2 / 11 · x64 | [下载 Windows 版（.exe）](https://github.com/qcy321/PaperWorkspace/releases/download/v2.0.6/PaperWorkspace-2.0.6-windows-x64-installer.exe) | 运行安装程序，选择程序和资料目录。 |
-| macOS 14 及以上 · Apple 芯片 | [下载 Mac 版（.dmg）](https://github.com/qcy321/PaperWorkspace/releases/download/v2.0.6/PaperWorkspace-2.0.6-macos-arm64.dmg) | 打开磁盘映像，把应用拖入「应用程序」。 |
+| Windows 10 22H2 / 11 · x64 | [下载 Windows 版（.exe）](https://github.com/qcy321/PaperWorkspace/releases/download/v2.0.7/PaperWorkspace-2.0.7-windows-x64-installer.exe) | 运行安装程序，选择程序和资料目录。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 Mac 版（.dmg）](https://github.com/qcy321/PaperWorkspace/releases/download/v2.0.7/PaperWorkspace-2.0.7-macos-arm64.dmg) | 打开磁盘映像，把应用拖入「应用程序」。 |
 
-**[v2.0.6 正式版](https://github.com/qcy321/PaperWorkspace/releases/tag/v2.0.6)** · 2026 年 12 月 24 日 · [查看安装包校验值](更新日志.md#文件校验)
+**[v2.0.7 正式版](https://github.com/qcy321/PaperWorkspace/releases/tag/v2.0.7)** · [查看安装包校验值](更新日志.md#文件校验)
 
 从 v2.0.5 或更早版本升级，请先[手动更新一次](使用说明.md#安装与升级)。从 v2.0.6 起，可在「本地设置 → 软件更新」中下载后续正式版。
 
